@@ -1,12 +1,13 @@
 {
   "name": "ux-ui-skills",
   "displayName": "UX/UI Skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Two standalone UX/UI skills: one for design and implementation, one for expert heuristic review.",
   "author": {
     "name": "Wincenth Matthews Muñoz"
   },
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://github.com/Riuryk90/ux-ui-skills",
   "repository": "https://github.com/Riuryk90/ux-ui-skills.git",
   "keywords": [
