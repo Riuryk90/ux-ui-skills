@@ -1,7 +1,5 @@
 # Principles
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: `GP` = Global Principle — criterio de diseño/revisión transversal, no implementación. Ninguno prescribe un componente, librería o valor visual específico. **Runtime**: `BOTH_RUNTIME` (build y review). **Size**: MEDIUM.
 
 Ningún `GP` sustituye a un requisito normativo (`AR`) o regulatorio (`ER`) — donde existe uno, el `GP` cita el requisito (`Related normative`) y añade el criterio de diseño más amplio que ese requisito sostiene, sin relajarlo.
@@ -137,4 +135,4 @@ Antes de entregar, verificar explícitamente la presencia de contenido/código h
 | MEDIUM | GP-010, GP-011, GP-012, GP-013 (4) |
 | LOW | ninguno |
 
-**Total: 17/17 GP.** Fuente: `research/synthesis/CONSOLIDATED-PRINCIPLES.md`.
+**Total: 17/17 GP.**

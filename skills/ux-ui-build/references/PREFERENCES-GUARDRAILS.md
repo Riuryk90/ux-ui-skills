@@ -1,7 +1,5 @@
 # Preferences & Guardrails
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: registro explícito de elementos que **no** deben convertirse en reglas de la Skill — evita que gusto personal disfrazado de UX se filtre como principio validado. **`PREFERENCE != UX PRINCIPLE`**. **Runtime**: `BOTH_RUNTIME`, con regla de verificación en el core de ambas Skills (tanto build al proponer estilo, como review al evaluar estilo, deben consultar esto antes de afirmar una regla de estilo visual). **Size**: SMALL.
 
 Dos ejes, nunca mezclados:
@@ -41,4 +39,4 @@ Ninguna entrada de esta sección es un hallazgo de corpus.
 
 Ningún elemento de este documento debe citarse en la Skill como regla, ni siquiera como "preferencia recomendada por defecto". Si una recomendación empieza a sugerir alguno de estos elementos como regla general, debe señalarse explícitamente que su origen es gusto/plataforma/stack específico, no evidencia consolidada (GP/BP/AR/ER).
 
-**Total: 7/7 Observed Non-Rules, 6/6 Preventive Watchlist (13 entradas).** Fuente: `research/synthesis/PREFERENCES-AND-NON-RULES.md`.
+**Total: 7/7 Observed Non-Rules, 6/6 Preventive Watchlist (13 entradas).**

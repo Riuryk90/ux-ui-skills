@@ -1,12 +1,12 @@
 # Heuristics
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: marco de evaluación heurística de usabilidad — 10 heurísticas de Nielsen (`NH-01`–`10`) + 14 reglas operativas candidatas (`HR-001`–`014`) + modelo de severidad. **Boundaries**: `EXPERT_HEURISTIC_REVIEW != USER_TESTING` — una heurística no es requisito WCAG, norma técnica, ley, criterio de certificación ni garantía de usabilidad; es un principio general de evaluación experta que puede incluso entrar en conflicto con otra. `ISSUE_SEVERITY != EVIDENCE_CONFIDENCE`. **Runtime**: `REVIEW_RUNTIME` únicamente. **Size**: MEDIUM (101 líneas — el documento más denso del corpus junto a `PRINCIPLES.md`, justificado por ser el aparato de evaluación heurística completo: 10 marcos + 14 reglas de aplicación + modelo de severidad + boundaries, consumido únicamente por la postura de revisión).
 
 ---
 
 ## Las 10 heurísticas (`NH-01`–`10`)
+
+Marco: Jakob Nielsen, «10 Usability Heuristics for User Interface Design» (definiciones parafraseadas y comentarios propios).
 
 Formato compacto: definición · límite contextual crítico · falso positivo típico · related.
 
@@ -59,7 +59,7 @@ Factores: **frequency** (¿común o rara?) · **impact** (¿fácil o difícil de
 
 ## Single Evaluator Limitation
 
-Fuente verificada directamente: "severity ratings from a single evaluator are too unreliable to be trusted" — recomendada la media de 3 evaluadores independientes; "each individual... is likely to miss some of the potential usability issues", de ahí 3–5 evaluadores recomendados. **Aplicación directa**: si la Skill opera como evaluador único, todo hallazgo de severidad/completitud debe marcarse explícitamente `SINGLE_EVALUATOR_LIMITATION` — nunca presentado con la confianza de un panel de 3–5.
+Jakob Nielsen, «Severity Ratings for Usability Problems»: "severity ratings from a single evaluator are too unreliable to be trusted" — recomendada la media de 3 evaluadores independientes; "each individual... is likely to miss some of the potential usability issues" (Kate Moran y Kelley Gordon, «How to Conduct a Heuristic Evaluation»), de ahí 3–5 evaluadores recomendados. **Aplicación directa**: si la Skill opera como evaluador único, todo hallazgo de severidad/completitud debe marcarse explícitamente `SINGLE_EVALUATOR_LIMITATION` — nunca presentado con la confianza de un panel de 3–5.
 
 ---
 
@@ -98,4 +98,4 @@ Fuente verificada directamente: "severity ratings from a single evaluator are to
 | `LEGAL_COMPLIANCE_REVIEW` | No |
 | `SECURITY_REVIEW` | No — prioridad sobre recomendación de usabilidad cuando ambas chocan (ver NH-09) |
 
-**Total: 10/10 NH.** Fuente: `research/usability/NIELSEN-HEURISTICS-ANALYSIS.md`, `HEURISTIC-CANDIDATE-RULES.md`, `HEURISTIC-EVALUATION-BOUNDARIES.md`.
+**Total: 10/10 NH.**

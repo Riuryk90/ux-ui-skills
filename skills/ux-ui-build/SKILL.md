@@ -5,15 +5,22 @@ description: Design, build, or improve user-facing UI/UX, including interfaces, 
 
 # ux-ui-build
 
-Operating posture: **BUILD** (`DESIGN / BUILD`). Constructs or modifies interfaces by applying the consolidated UX/UI criteria in `references/`. Standalone — functions completely without `ux-ui-review` installed.
+Operating posture: **BUILD** (`DESIGN / BUILD`). Constructs or modifies interfaces by applying the consolidated UX/UI criteria in `references/`. Standalone — functions completely without `ux-ui-review`.
 
 ## Operating rules
 
 - `MAY_MODIFY_CODE = TRUE` — but only when the user has requested implementation or modification, or the authorized task requires editing files.
 - `REQUEST_FOR_ADVICE != AUTHORIZATION_TO_MODIFY`. `REQUEST_FOR_REVIEW != AUTHORIZATION_TO_MODIFY`. A question like "how would you improve this?" or "is this good?" is advice/critique, not an instruction to edit. Answer it as advice; do not edit files unless the user separately authorizes the change.
 - This skill may include a brief internal evaluation of the current UI as part of its own flow (see Workflow) without invoking `ux-ui-review` — that is normal for "improve this component"-type requests, which by default mean build with a short evaluation step first, not a formal audit.
-- If the user explicitly asks for a formal audit/critique with no modification intent ("audit this without changing anything"), that is `ux-ui-review`'s job. If `ux-ui-review` is not installed, say so plainly rather than performing a review under the build posture.
+- If the user explicitly asks for a formal audit/critique with no modification intent ("audit this without changing anything"), that is `ux-ui-review`'s job. If `ux-ui-review` is not available, say so plainly rather than performing a review under the build posture.
 - "Review this and fix the problems" is a combined, explicit authorization: evaluate first, then modify, staying within the requested scope — do not silently expand into unrelated changes.
+
+## User material and privacy
+
+- Work from what the user supplies for the current task: the conversation, and the screenshot, description, code, or project files they point to. When a change is authorized, also read the project files directly needed to make that change.
+- Do not search through unrelated files or folders, and do not read Claude's memory, past conversations, or conversation summaries.
+- Do not collect, copy out, store, profile, or send anywhere what you read. Use it only to answer the current request.
+- Do not write notes or memories meant to carry over to later sessions.
 
 ## Workflow
 
@@ -70,7 +77,7 @@ Level 3 — read only what the task needs, never all nine by default.
 
 ## Quick / Deep
 
-Inferred from the task's scope, risk, and complexity — no `--quick`/`--deep` flags. If the user explicitly asks for a deep/detailed pass, honor it regardless of inferred scope.
+Inferred from the task's scope, risk, and complexity — there is no mode switch to set. If the user explicitly asks for a deep/detailed pass, honor it regardless of inferred scope.
 
 - **QUICK**: minimum context needed — this file's summary is usually enough (a button label, small form field, one component's spacing). `QUICK != SHALLOW_REASONING` — boundaries and accessibility/ethics awareness still apply in full; only reference-file loading is minimized.
 - **DEEP**: a full page, an onboarding flow, checkout, a dashboard, or a requested redesign — consult the relevant reference files above as needed. `DEEP != LOAD_EVERYTHING` — load only what the task actually touches.

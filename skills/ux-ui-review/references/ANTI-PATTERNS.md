@@ -1,7 +1,5 @@
 # Anti-Patterns
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: `AP` = mecanismo de riesgo confirmado en el corpus — no una declaración de incumplimiento normativo/legal. Cada entrada se relaciona con `AR`/`ER`/`GP` como candidato a auditar, nunca como veredicto. **`severity`** (qué tan grave si es real) y **`confidence`** (qué tan seguro es que el hallazgo es real) se mantienen **explícitamente separados** — nunca un único "HIGH/MEDIUM/LOW" ambiguo. AppSec/seguridad de backend queda fuera de este catálogo (`OUT_OF_SCOPE_FOR_UXUI_SKILL`). **Runtime**: `REVIEW_RUNTIME` únicamente. **Size**: MEDIUM.
 
 ---
@@ -29,4 +27,4 @@
 | MEDIUM | AP-006–010 (5) | MEDIUM | AP-003, AP-007, AP-009 (3) |
 | LOW | AP-011, AP-012 (2) | LOW | AP-008, AP-010, AP-011, AP-012 (4) |
 
-Severity y confidence no correlacionan linealmente (ej. AP-003 es severity HIGH / confidence MEDIUM). **Total: 12/12 AP.** Fuente: `research/synthesis/ANTI-PATTERN-TAXONOMY.md`.
+Severity y confidence no correlacionan linealmente (ej. AP-003 es severity HIGH / confidence MEDIUM). **Total: 12/12 AP.**

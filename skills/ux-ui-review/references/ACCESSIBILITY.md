@@ -1,7 +1,5 @@
 # Accessibility
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: consolidación operativa de `AR-001`–`AR-020` (WCAG 2.2). **Boundary**: `ACCESSIBILITY_REVIEW != FORMAL_WCAG_AUDIT` — aplicar estos criterios durante diseño/revisión es núcleo de la Skill; declarar cumplimiento/incumplimiento formal (A/AA/AAA) requiere auditoría con herramientas y revisión humana calificada, que la Skill no realiza. **`SOURCE AUTHORITY != BINDING LEGAL FORCE`**: ningún hallazgo de este documento es una declaración de compliance formal. **Runtime**: `BOTH_RUNTIME`. **Size**: MEDIUM.
 
 **Distinción de nivel de conformidad**: AA es el nivel de referencia típico de la industria; **AAA es un nivel superior, no un mínimo universal** — nunca presentar un requisito AAA como si fuera AA sin decirlo explícitamente (AR-003, AR-008, AR-009 son AAA).
@@ -62,4 +60,4 @@ Interpretan o documentan un requisito — no son el texto normativo en sí.
 - La jurisdicción/nivel de conformidad importa: no presentar un requisito AAA como si fuera AA sin decirlo.
 - Ver `HEURISTICS.md` §Nielsen vs WCAG — un hallazgo heurístico y uno normativo se citan siempre por separado, nunca fusionados en un solo veredicto.
 
-**Total: 20/20 AR.** Fuente: `research/synthesis/NORMATIVE-AND-REGULATORY-RULES.md` §Accessibility.
+**Total: 20/20 AR.**

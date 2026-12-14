@@ -1,7 +1,5 @@
 # Best Practices
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: `BP` = recomendación concreta y beneficiosa, respaldada por evidencia real pero de una o dos fuentes — no alcanza el umbral de convergencia de un `GP`. **`BEST_PRACTICE != REQUIREMENT`**: ninguna `BP` es obligatoria por sí misma; cada una es un caso de aplicación concreto, típicamente de un `GP` más amplio. **Runtime**: `BUILD_RUNTIME` únicamente (review puede citar una BP por nombre sin necesitar el catálogo completo). **Size**: SMALL.
 
 ---
@@ -18,4 +16,4 @@
 | BP-008 | Reductores de fricción explícitos y verdaderos ("no requiere tarjeta", "cancela cuando quieras") justo antes de un CTA con fricción percibida real | CTA de conversión con fricción real (pago, suscripción, compromiso de tiempo) | Los reductores deben ser verdaderos — uno falso cae bajo GP-010 | LOW | GP-009, GP-010, ER-008 |
 | BP-009 | Nombre accesible textual (`aria-label`/`title`) en controles cuyo único indicador visual es color/ícono (ej. swatches de color) | Selectores de color/variante visual en e-commerce/filtros | Ninguna | LOW | GP-004, GP-006, AR-013, AR-020 |
 
-**Total: 9/9 BP.** Todas `LOW` o `MEDIUM` — ninguna `HIGH` por diseño: una BP con convergencia de 2+ clases de evidencia fuertes se habría promovido a `GP`. Fuente: `research/synthesis/BEST-PRACTICES.md`.
+**Total: 9/9 BP.** Todas `LOW` o `MEDIUM` — ninguna `HIGH` por diseño: una BP con convergencia de 2+ clases de evidencia fuertes se habría promovido a `GP`.

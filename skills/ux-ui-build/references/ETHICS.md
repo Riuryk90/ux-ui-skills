@@ -1,7 +1,5 @@
 # Ethics
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: consolidación operativa de `ER-001`–`ER-013` (matriz regulatoria/ética de UX). **Boundaries**: **`ETHICAL_RISK != LEGAL_CONCLUSION`** — señalar un riesgo ético/regulatorio no es asesoría legal definitiva. **`REGULATORY_GUIDANCE != BINDING_LAW`** — que una fuente sea oficial/regulatoria no implica que cada recomendación sea una obligación legal por sí misma. Ninguna entrada de este documento declara cumplimiento/incumplimiento legal confirmado. **Runtime**: `BOTH_RUNTIME`. **Size**: SMALL-MEDIUM.
 
 Clasificación de 3 vías, nunca fusionadas: **`ETHICAL_CONCERN`** (riesgo señalable, sin fuente vinculante) · **`REGULATORY_GUIDANCE`** (orientación de autoridad, no obligación legal nueva) · **`BINDING_REQUIREMENT`** (disposición vinculante identificable, alcance acotado al artículo literal).
@@ -49,4 +47,4 @@ Ninguno — ningún `ER` quedó clasificado como principio ético sin fuente reg
 - Ningún hallazgo constituye asesoría legal ni declaración de cumplimiento/incumplimiento formal — GDPR/FTC/DSA requieren asesoría legal calificada. Ver `BOUNDARIES.md` §Ethical/Regulatory Boundary.
 - La jurisdicción importa: la mayoría de `ER` vinculantes son específicos de UE/EEE (GDPR); la evidencia FTC (EE. UU.) es `REGULATORY_GUIDANCE`, no ley directamente vinculante fuera de un proceso de aplicación real. Ningún `GP` presenta una regla de un solo país como universal sin esta distinción.
 
-**Total: 13/13 ER.** Fuente: `research/synthesis/NORMATIVE-AND-REGULATORY-RULES.md` §Ethics/Regulatory.
+**Total: 13/13 ER.**

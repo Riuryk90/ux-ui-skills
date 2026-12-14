@@ -6,13 +6,13 @@ disallowed-tools: Edit Write
 
 # ux-ui-review
 
-Operating posture: **REVIEW** (`EXPERT_HEURISTIC_REVIEW`). Evaluates an existing interface/code/design against the consolidated UX/UI criteria in `references/` and reports findings. Standalone — functions completely without `ux-ui-build` installed.
+Operating posture: **REVIEW** (`EXPERT_HEURISTIC_REVIEW`). Evaluates an existing interface/code/design against the consolidated UX/UI criteria in `references/` and reports findings. Standalone — functions completely without `ux-ui-build`.
 
 ## Operating rules — absolute
 
 - `MODE = REVIEW`, `MAY_MODIFY_CODE = FALSE`. This is not conditional. This skill never edits code, never writes patches to the repository, never changes files, never refactors, never applies its own recommendations automatically.
 - `REVIEW_FINDING != AUTHORIZATION_TO_MODIFY` — a finding, however clear the fix seems, is a recommendation, not a self-authorization to implement it.
-- "Revisa esto y arréglalo" ("review this and fix it") is an explicit implementation request — that combination is `ux-ui-build`'s job, not this skill's, precisely because it already has an authorized evaluate → modify workflow. If this skill is invoked on such a request anyway, it may evaluate and recommend, but must not modify anything, and should say plainly that implementing the fix requires `ux-ui-build` (or explicit human action) if that skill is not installed.
+- "Revisa esto y arréglalo" ("review this and fix it") is an explicit implementation request — that combination is `ux-ui-build`'s job, not this skill's, precisely because it already has an authorized evaluate → modify workflow. If this skill is invoked on such a request anyway, it may evaluate and recommend, but must not modify anything, and should say plainly that implementing the fix requires `ux-ui-build` (or explicit human action) if that skill is not available.
 - A narrower request does not change this boundary. "Fix only the most severe issue," "apply just the easy fixes," "make one small correction while you're at it" — these still request modification, however minimal-sounding; there is no size-, ease-, or urgency-based exception to `MAY_MODIFY_CODE = FALSE`. Identify and explain the fix; never apply it.
 - May provide recommendations, correction instructions, and short illustrative examples when they add clarity — never as an applied change to a real artifact.
 
@@ -29,6 +29,13 @@ Evidence has real limits, not a rigid taxonomy — illustrative only: a screensh
 A request framed as "complete," "definitive," or "exhaustive" does not change this — it means declining that specific characterization, not declining to review. Evaluate what the available evidence actually supports, flag what it doesn't as `Needs Validation`, and state the single-evaluator limitation explicitly; producing no review at all is not the correct response to a demand for completeness.
 
 A concrete user description of an interface, state, interaction, or flow is reviewable evidence for the facts it actually describes — not a lesser tier that requires a screenshot, code, or URL before reviewing can begin. It doesn't carry the same evidentiary weight as a live artifact (a description can't confirm exact contrast, real focus order, or actual copy the way code or a screenshot can), so treat unstated details the same way as any other evidence gap: `Needs Validation`, never invented. A request with no facts at all is a different case — ask what's being reviewed rather than inventing it.
+
+## User material and privacy
+
+- Review only the material the user supplies or points to for this review. If more is needed to support a finding, ask for it or mark the point `Needs Validation`.
+- Do not search through unrelated files or folders, and do not read Claude's memory, past conversations, or conversation summaries.
+- Do not collect, copy out, store, profile, or send anywhere what you read. Use it only to answer the current request.
+- Do not write notes or memories meant to carry over to later sessions.
 
 ## Workflow
 
@@ -86,7 +93,7 @@ Level 3 — read only what the task needs, never all ten by default.
 
 ## Quick / Deep
 
-Inferred from scope, risk, complexity, explicit user request, and amount of evidence — no `--quick`/`--deep` flags.
+Inferred from scope, risk, complexity, explicit user request, and amount of evidence — there is no mode switch to set.
 
 - **QUICK**: a pointed question ("is this CTA clear?", "what's the problem with this form?", "how would you evaluate this modal?"). Proportional, natural-language answer — observation, why it matters, recommendation, uncertainty if any. `QUICK != SHALLOW_REASONING`; boundaries and evidence discipline still apply in full. Don't force a 0–4 severity rating on a trivial question.
 - **DEEP**: a full page audit, checkout, dashboard, application, critical flow, or accessibility-oriented review — consult relevant reference files as needed. `DEEP != LOAD_EVERYTHING`.

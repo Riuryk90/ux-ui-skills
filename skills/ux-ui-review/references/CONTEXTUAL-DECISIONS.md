@@ -1,7 +1,5 @@
 # Contextual Decisions
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: tensiones donde el corpus muestra evidencia real de que no existe una única mejor respuesta — dependen del contexto (audiencia, densidad de información, madurez del producto, plataforma). Ninguna tensión aquí se inventó sin evidencia: cada `CD` cita convergencia o contraste real entre 2+ fuentes independientes. **Runtime**: `BOTH_RUNTIME`, `LOAD_ON_DEMAND` con puntero condicional en el core de ambas Skills. **Size**: TINY.
 
 ---
@@ -47,4 +45,4 @@ Por disciplina explícita del corpus, estas tensiones **no** se elevan a `CD` po
 - **Abstraction vs. explicit control** — evidencia demasiado indirecta.
 - **Automation vs. user control** — evidencia demasiado dispersa.
 
-**Total: 5/5 CD.** Fuente: `research/synthesis/CONTEXTUAL-DECISIONS.md`.
+**Total: 5/5 CD.**

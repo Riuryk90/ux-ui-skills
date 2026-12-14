@@ -1,7 +1,5 @@
 # Patterns
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: 16 familias conceptuales — cada una responde "¿qué solución reutilizable existe para este problema?", no "qué debe hacerse siempre". Ningún patrón es una regla obligatoria; donde la evidencia lo sostiene, alimenta un `GP` (columna Related), pero la familia sigue siendo una opción, no un mandato. No es galería de sitios/templates — sin capturas ni nombres comerciales. **Runtime**: `BOTH_RUNTIME`. **Size**: MEDIUM.
 
 **Nota de alcance**: "Ecommerce" (composición de PF-05/06/08/09) y "Motion" (alias fusionado en PF-03) **no** son familias independientes — ver nota de inventario al final.
@@ -64,4 +62,4 @@ No cuentan como familia independiente (categorías transversales/alias, no probl
 - **Ecommerce** — composición de PF-05, PF-06, PF-08, PF-09 aplicada al dominio e-commerce.
 - **"Motion"** — alias fusionado dentro de PF-03 (Hero/Motion).
 
-**Total: 16/16 Pattern Families.** Fuente: `research/synthesis/PATTERN-TAXONOMY.md` (tabla "Inventario canónico").
+**Total: 16/16 Pattern Families.**

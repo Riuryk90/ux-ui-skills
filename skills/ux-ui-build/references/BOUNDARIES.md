@@ -1,7 +1,5 @@
 # Boundaries
 
-> Canonical operational knowledge. Derived from versioned research under `/research`. Do not edit projected runtime copies manually.
-
 **Role**: qué queda explícitamente fuera del núcleo de la Skill, y las fronteras de accesibilidad/ética que deben mantenerse aunque el conocimiento relacionado sí sea parte del núcleo. **`AGENT_OBSERVATION != USER_EVIDENCE`**. **Runtime**: `BOTH_RUNTIME` — versión condensada siempre cargada en ambas Skills, versión completa bajo demanda. **Size**: SMALL.
 
 ---
@@ -56,7 +54,3 @@ Que la Skill haga bien (1) no implica (2), (3) ni (4).
 ## Actividades de evaluación heurística (ver detalle completo en `HEURISTICS.md`)
 
 `EXPERT_HEURISTIC_REVIEW` y `ACCESSIBILITY_REVIEW` — ejecutables directamente. `FORMAL_ACCESSIBILITY_AUDIT`, `USER_TESTING`, `ANALYTICS_VALIDATION`, `LEGAL_COMPLIANCE_REVIEW`, `SECURITY_REVIEW` — no ejecutables directamente por la Skill.
-
----
-
-Fuente: `research/synthesis/METHODOLOGY-BOUNDARIES.md`, `research/usability/HEURISTIC-EVALUATION-BOUNDARIES.md`.
