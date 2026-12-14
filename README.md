@@ -1,65 +1,40 @@
 # UX/UI Skills
 
-Version: 1.0.0 public package
+Community edition, version 1.0.1. Design with context.
 
-Author: Wincenth Matthews Muñoz
+UX/UI Skills is a pair of written Skills that give Claude consistent UX/UI judgment when you design an interface or ask for a critique of one. It is made only of instructions and reference text: it ships no executable code, connects to no service, and declares no tools of its own.
 
-License: MIT
+## The two Skills
 
-This package contains two standalone skills:
+- **ux-ui-build** designs, builds, or improves user-facing interfaces: pages, components, forms, navigation, layouts, dashboards, and interaction states. It changes files only when you ask for implementation. Asking for advice or for a review is not permission to edit.
+- **ux-ui-review** is a read-only expert review of an existing interface, screenshot, flow, or frontend code. It reports findings with severity and confidence and does not modify anything, even when a fix looks obvious.
 
-- `ux-ui-build`: for designing, building, or improving user-facing interfaces when implementation or solution-oriented design help is wanted.
-- `ux-ui-review`: for read-only expert UX/UI review of existing interfaces, pages, components, flows, screenshots, or frontend code.
+Each Skill works on its own.
 
-The skills share a canonical UX/UI knowledge base projected into each skill's `references/` directory. They are intentionally separated so a build task does not behave like a formal audit, and a review task never edits files.
+## How to use it
 
-## Package Layout
+Describe your task in plain language and Claude picks the matching Skill. You can also name the Skill in your request. Three examples:
 
-```text
-ux-ui-skills/
-├── .codex-plugin/plugin.json
-├── .claude-plugin/plugin.json
-├── LICENSE
-├── skills/
-│   ├── ux-ui-build/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   └── ux-ui-review/
-│       ├── SKILL.md
-│       └── references/
-├── CHANGELOG.md
-├── PACKAGE-MANIFEST.md
-└── RELEASE-NOTES.md
-```
+1. "Design a sign-up form for a small clinic. Keyboard users must be able to complete it."
+2. "Review this checkout screenshot and tell me the most serious usability problems. Do not change anything."
+3. "Improve the empty, loading, and error states of this dashboard component, keeping our existing design system."
 
-## ChatGPT / Codex Local Use
+To evaluate and fix in one go, ask for both: "Review this page and fix the problems you find."
 
-Use `.codex-plugin/plugin.json` as the OpenAI/Codex plugin manifest. The manifest points to `./skills/`, which contains both skill folders.
+## What it reads and what it keeps
 
-For repo or personal marketplace installation, expose this package folder through a local marketplace entry that points to the plugin root. No MCP server, app integration, hooks, credentials, or external service is required.
+The Skills work from what you give Claude for the current task: your message, and the screenshot, description, code, or project files you point to. When you authorize a change, Claude also reads the project files needed to make it. The Skills instruct Claude not to search unrelated files, not to read memory or past conversations, and not to collect, store, profile, or send your material anywhere. The plugin itself collects no data. How Claude and your host application handle your content is governed by their own terms.
 
-For OpenAI platform publication, create a new plugin from the OpenAI plugin portal and choose the skills-only option. Upload or point the submission to this package after reviewing the manifest, README, and license.
+## Limits
 
-## Claude-Compatible Use
+These Skills do not provide formal WCAG certification, user testing, analytics validation, legal review, or a security audit. They can point out risks and recommend that you validate them. A review is the judgment of a single evaluator, not a panel. Some reference material is written in Spanish; answers follow the language you write in.
 
-Use `.claude-plugin/plugin.json` and the same `skills/` directory for a Claude Code skills-only archive. The package contains no Claude-specific commands, hooks, MCP server, user configuration, or live artifact dependency.
+## Troubleshooting and support
 
-For local Claude Code testing, clone this repository and load it as a local plugin directory. For public distribution, this repository can be used as the public source package; marketplace submission can be handled separately if Anthropic requests a marketplace catalog file or review form.
+If a Skill does not activate, name it in your request. If a review comes back too general, share a screenshot or the relevant code and say who the users are and what they are trying to do. To report a problem or a security concern, open an issue in the source repository listed in the plugin manifest.
 
-For a step-by-step local setup guide in Spanish, see [Claude Code Local Manual](docs/CLAUDE-CODE-LOCAL.md).
+## Sources and license
 
-## Usage
+The reference guides are original summaries from the author's research. They name their external sources where they rely on them, including WCAG 2.2, specific GDPR articles, FTC guidance, and the usability work of Jakob Nielsen and Nielsen Norman Group. Those works belong to their owners, and naming them implies no endorsement.
 
-Use `ux-ui-build` when the task is to design, build, modify, or improve an interface, component, page, layout, navigation, form, dashboard, landing page, responsive state, or interaction.
-
-Use `ux-ui-review` when the task is to evaluate, audit, critique, diagnose, or prioritize issues in an existing UI without modifying files.
-
-For combined requests such as "review this and fix it," use `ux-ui-build`, because that request includes authorization to evaluate and modify. `ux-ui-review` remains read-only even when a requested fix looks obvious.
-
-## Boundaries
-
-These skills do not claim formal WCAG certification, legal review, security review, analytics validation, or user testing. They may flag risks and recommend validation, but they must not invent user behavior, conversion numbers, compliance conclusions, or test results.
-
-## Provenance
-
-Runtime reference files are generated artifacts projected from `canonical/knowledge/` in the source repository. Do not edit files under `skills/*/references/` manually; update canonical knowledge and reproject instead.
+Author: Wincenth Matthews Muñoz. License: MIT, see the LICENSE file.
