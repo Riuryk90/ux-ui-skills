@@ -1,40 +1,67 @@
 # UX/UI Skills
 
-Community edition, version 1.0.1. Design with context.
+**Design with context.**
 
-UX/UI Skills is a pair of written Skills that give Claude consistent UX/UI judgment when you design an interface or ask for a critique of one. It is made only of instructions and reference text: it ships no executable code, connects to no service, and declares no tools of its own.
+Design digital experiences with a workflow grounded in user goals, project constraints, and verifiable UX/UI criteria. Build an interface, or ask for an expert review that turns observations into findings you can act on.
 
-## The two Skills
+Community edition · **v1.0.1** · **MIT**
 
-- **ux-ui-build** designs, builds, or improves user-facing interfaces: pages, components, forms, navigation, layouts, dashboards, and interaction states. It changes files only when you ask for implementation. Asking for advice or for a review is not permission to edit.
-- **ux-ui-review** is a read-only expert review of an existing interface, screenshot, flow, or frontend code. It reports findings with severity and confidence and does not modify anything, even when a fix looks obvious.
+## What is UX/UI Skills?
 
-Each Skill works on its own.
+UX/UI Skills gives Claude two independent Skills for the design and evaluation of digital interfaces. They bring structure to decisions about hierarchy, interaction, accessibility, and consistency across screens and states.
 
-## How to use it
+Start with the intended user, the task, and the constraints. Design decisions can then be explained in context. Review findings can cite the evidence, explain the impact, and identify what still needs validation.
 
-Describe your task in plain language and Claude picks the matching Skill. You can also name the Skill in your request. Three examples:
+## Two complementary Skills
 
-1. "Design a sign-up form for a small clinic. Keyboard users must be able to complete it."
-2. "Review this checkout screenshot and tell me the most serious usability problems. Do not change anything."
-3. "Improve the empty, loading, and error states of this dashboard component, keeping our existing design system."
+### Build · ux-ui-build
 
-To evaluate and fix in one go, ask for both: "Review this page and fix the problems you find."
+Use Build to understand a project, propose a design direction, or design and improve an interface. It can work through information structure, layout, components, and interaction states. Implementation requires explicit authorization and stays within the requested scope.
 
-## What it reads and what it keeps
+### Review · ux-ui-review
 
-The Skills work from what you give Claude for the current task: your message, and the screenshot, description, code, or project files you point to. When you authorize a change, Claude also reads the project files needed to make it. The Skills instruct Claude not to search unrelated files, not to read memory or past conversations, and not to collect, store, profile, or send your material anywhere. The plugin itself collects no data. How Claude and your host application handle your content is governed by their own terms.
+Use Review to evaluate an existing interface, flow, screenshot, or frontend code. It reports findings, the evidence behind them, and recommendations. Severity and confidence are assessed separately. **Read-only** · `MAY_MODIFY_CODE = FALSE`.
 
-## Limits
+## How they work together
 
-These Skills do not provide formal WCAG certification, user testing, analytics validation, legal review, or a security audit. They can point out risks and recommend that you validate them. A review is the judgment of a single evaluator, not a panel. Some reference material is written in Spanish; answers follow the language you write in.
+**Context → Build → Review → Human decision → Authorized improvement**
 
-## Troubleshooting and support
+This is a workflow you direct. Provide the context, choose a Skill for the task, and decide which findings to act on before authorizing any change. Each Skill also works independently.
 
-If a Skill does not activate, name it in your request. If a review comes back too general, share a screenshot or the relevant code and say who the users are and what they are trying to do. To report a problem or a security concern, open an issue in the source repository listed in the plugin manifest.
+## Core principles
 
-## Sources and license
+- **Semantic fidelity.** Use the product’s language and domain conventions. Preserve the meaning of content and the behavior people rely on.
+- **Contextual design.** Base decisions on the user’s task, goals, and constraints.
+- **Visual excellence.** Use hierarchy, typography, spacing, and consistency to make the experience easier to navigate and understand.
+- **Context over personal aesthetic preference.** Judge a visual choice by how it serves the task.
+- **Existing stack over personal stack preference.** Work within the project’s technology and conventions unless the user asks for a change.
+- **Explicit authorization before modification.** Advice and review findings support a decision. They grant no permission to edit.
 
-The reference guides are original summaries from the author's research. They name their external sources where they rely on them, including WCAG 2.2, specific GDPR articles, FTC guidance, and the usability work of Jakob Nielsen and Nielsen Norman Group. Those works belong to their owners, and naming them implies no endorsement.
+## Example use cases
 
-Author: Wincenth Matthews Muñoz. License: MIT, see the LICENSE file.
+- **UX/UI review.** “Review this checkout flow. Identify the main obstacles and cite the evidence for each finding.”
+- **Visual direction.** “Propose a clearer hierarchy for this dashboard. Preserve its data and actions.”
+- **Contextual design.** “Design a booking screen for mobile users choosing a class and time slot.”
+- **Accessibility review.** “Inspect keyboard flow, focus visibility, labels, and error messages. Identify what needs manual validation.”
+- **Authorized implementation.** “Update the booking form’s empty and error states in the component I’ve identified. Preserve its fields and submission behavior.”
+
+## Documentation
+
+- **Build and its criteria.** `skills/ux-ui-build/SKILL.md`
+- **Review and its reporting approach.** `skills/ux-ui-review/SKILL.md`
+
+Both Skill folders contain their own reference guides.
+
+### En español
+
+UX/UI Skills ayuda a diseñar interfaces según el contexto y a revisarlas con criterios explícitos. Build puede implementar cambios con autorización. Review entrega hallazgos en solo lectura. En los dos documentos indicados arriba encontrarás el flujo de cada Skill y el índice de sus guías. Parte de las referencias está en español.
+
+## Compatibility and limitations
+
+Package structure has been validated with Claude Code 2.1.327. The host determines the available tools and permissions. The Skills use the material you provide for the current task and, for authorized edits, the project files needed to make them. The package contains written guidance and reference material. It declares no external services.
+
+An expert review can identify usability and accessibility risks. User testing, formal accessibility certification, legal review, and security audits require separate validation.
+
+## License
+
+MIT · `LICENSE`
