@@ -58,6 +58,6 @@ Interpretan o documentan un requisito — no son el texto normativo en sí.
 
 - Ningún hallazgo de este documento constituye declaración de cumplimiento/incumplimiento formal — WCAG requiere auditoría con herramientas y revisión humana; ver `BOUNDARIES.md` §Accessibility Boundary.
 - La jurisdicción/nivel de conformidad importa: no presentar un requisito AAA como si fuera AA sin decirlo.
-- Ver `HEURISTICS.md` §Nielsen vs WCAG — un hallazgo heurístico y uno normativo se citan siempre por separado, nunca fusionados en un solo veredicto.
+- Un hallazgo heurístico y uno normativo se citan siempre por separado, nunca fusionados en un solo veredicto.
 
 **Total: 20/20 AR.**

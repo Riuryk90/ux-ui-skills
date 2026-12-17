@@ -109,7 +109,7 @@ Colores, tipografía y otros valores reutilizados deben definirse como tokens se
 - **Scope**: proyectos CSS/SCSS de tamaño medio-grande, cualquier stack con sistema de temas.
 - **Exceptions**: páginas triviales de una sola sección no necesitan la abstracción.
 - **Trade-offs**: mayor esfuerzo inicial de definición del sistema de tokens — se amortiza con el mantenimiento.
-- **Confidence**: HIGH. **Related**: facilita cumplir AR-002/AR-006 (contraste) de forma consistente. **No relacionado con** NH-08 (minimalismo) — ver `HEURISTICS.md`.
+- **Confidence**: HIGH. **Related**: facilita cumplir AR-002/AR-006 (contraste) de forma consistente. **No relacionado con** NH-08 (minimalismo).
 
 ### GP-016 — Auditar consistencia por separado de corrección
 Que un patrón esté implementado correctamente en un lugar no verifica que esté aplicado consistentemente en todas las instancias del mismo patrón — la consistencia intra-producto debe auditarse explícitamente, no asumirse.

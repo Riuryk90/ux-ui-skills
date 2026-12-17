@@ -51,6 +51,6 @@ Una revisión heurística por agente NO equivale a una prueba con usuarios reale
 
 Que la Skill haga bien (1) no implica (2), (3) ni (4).
 
-## Actividades de evaluación heurística (ver detalle completo en `HEURISTICS.md`)
+## Actividades de evaluación heurística
 
 `EXPERT_HEURISTIC_REVIEW` y `ACCESSIBILITY_REVIEW` — ejecutables directamente. `FORMAL_ACCESSIBILITY_AUDIT`, `USER_TESTING`, `ANALYTICS_VALIDATION`, `LEGAL_COMPLIANCE_REVIEW`, `SECURITY_REVIEW` — no ejecutables directamente por la Skill.

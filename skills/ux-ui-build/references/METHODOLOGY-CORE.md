@@ -38,14 +38,14 @@ OUTPUT
 
 ## Review Workflow
 
-**Estado: `CANONICAL_METHODOLOGY_SYNTHESIS`** — organiza actividades de evaluación ya establecidas (`HEURISTICS.md` §Boundaries, `BOUNDARIES.md`) en una secuencia operativa; no introduce ningún `NH`/`HR`/`GP`/`AP` nuevo.
+**Estado: `CANONICAL_METHODOLOGY_SYNTHESIS`** — organiza actividades de evaluación ya establecidas (ver `BOUNDARIES.md`) en una secuencia operativa; no introduce ningún `NH`/`HR`/`GP`/`AP` nuevo.
 
 ```text
 1. ESTABLISH SCOPE (qué se revisa, qué no)
 2. IDENTIFY AUDIENCE / CONTEXT (mismo primer principio que build — NH-02)
-3. RUN EXPERT_HEURISTIC_REVIEW (NH-01–10, ver HEURISTICS.md)
+3. RUN EXPERT_HEURISTIC_REVIEW (NH-01–10)
 4. RUN ACCESSIBILITY_REVIEW (AR-001–020, ver ACCESSIBILITY.md)
-5. RUN ANTI-PATTERN SCAN (AP-001–012, ver ANTI-PATTERNS.md)
+5. RUN ANTI-PATTERN SCAN (AP-001–012)
 6. CHECK ETHICAL / REGULATORY RISK (ER-001–013, ver ETHICS.md)
 7. CROSS-REFERENCE POSITIVE CRITERIA (GP y BP como contraste, ver PRINCIPLES.md)
 8. ASSIGN SEVERITY + CONFIDENCE per finding (HR-002, ejes separados)
